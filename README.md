@@ -16,7 +16,7 @@ Inspirado en la **Teoría Dual del Pensamiento** (Kahneman), los **subestados e 
 
 A diferencia de los motores monolíticos de fuerza bruta o los LLMs puros propensos a alucinaciones espaciales, ACMA-Chess desacopla la percepción determinista, la memoria, la intuición y el cálculo deliberado:
 
-![Diagrama de Arquitectura ACMA-Chess](assets/arquitectura.jpeg)
+![Diagrama de Arquitectura ACMA-Chess](assets/arquitectura.jpg)
 
 ### Perfilado de Agentes y Bus Central
 
