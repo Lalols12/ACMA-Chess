@@ -114,7 +114,9 @@ ACMA-Chess/
 
 **Eduardo López Salinas**  
 Escuela Superior de Cómputo (ESCOM) / Centro de Investigación en Computación (CIC) — Instituto Politécnico Nacional (IPN).
+
 **Ricardo Barrón Fernández**  
 Centro de Investigación en Computación (CIC) — Instituto Politécnico Nacional (IPN).
+
 **Josue Guitierrez Andrade**  
 Centro de Investigación en Computación (CIC) — Instituto Politécnico Nacional (IPN).
